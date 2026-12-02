@@ -1,0 +1,4 @@
+Coloca aqui el driver de MySQL: mysql-connector-j-X.X.X.jar
+(descargalo de https://dev.mysql.com/downloads/connector/j/ -> "Platform Independent" -> ZIP)
+Luego en Eclipse: clic derecho al proyecto > Build Path > Configure Build Path >
+Libraries > Classpath > Add JARs... > lib > mysql-connector-j-X.X.X.jar > Apply and Close

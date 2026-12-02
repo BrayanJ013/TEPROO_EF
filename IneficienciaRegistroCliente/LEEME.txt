@@ -1,0 +1,19 @@
+CONECTAR EL PROYECTO A MYSQL - PASOS RAPIDOS
+============================================
+1) Tener MySQL Server 8.x iniciado (y MySQL Workbench o la consola "mysql").
+2) Ejecutar el script  sql/cafeteria_puntos.sql  (crea la base cafeteria_puntos, las tablas y los datos iniciales).
+   Si ya tenias la base creada, vuelve a ejecutarlo: agrega solo lo nuevo (codigo de producto y tabla usuario) sin borrar datos.
+3) Descargar el driver "Connector/J" (Platform Independent, ZIP), sacar el archivo
+   mysql-connector-j-X.X.X.jar y copiarlo a la carpeta  lib/  del proyecto.
+4) Eclipse: clic derecho al proyecto > Build Path > Configure Build Path > Libraries >
+   Classpath > Add JARs... > lib/mysql-connector-j-X.X.X.jar > Apply and Close.
+5) Abrir  src/dao/Conexion.java  y poner tu USUARIO y CLAVE de MySQL.
+6) Ejecutar  src/gui/GuiLogin.java  (Run As > Java Application).
+   Usuario: admin     Contrasena: admin123
+   Flujo: Login -> Presentacion (foto) -> Ventana principal.
+
+Si algo falla, el programa muestra un mensaje indicando que revisar.
+Nota: las ventanas ya no tienen main(); todo arranca desde GuiLogin.
+
+PERSONALIZAR LA PRESENTACION: reemplaza la foto src/presentacion/presentacion.jpg por la tuya y
+los segundos (SEGUNDOS) se cambian en src/gui/GuiPresentacion.java.
